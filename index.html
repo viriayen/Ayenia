@@ -10,11 +10,14 @@
     <image href="kita.png" width="2900" height="1400"/>
     <polygon
       points="1150,700 1750,500 1750,900" fill="red" fill-opacity="0.4"
-      onclick="ilSec()"></polygon>
+      onclick="ilSec('Ankara')"></polygon>
+    <polygon
+      points="2050,700 1750,500 1750,900" fill="green" fill-opacity="0.4"
+      onclick="ilSec('Eskişehir')"></polygon>
   </svg>
   <script>
-    function ilSec() {
-      alert("Bir ile dokundun!")
+    function ilSec(isim) {
+      alert(isim + " iline dokundun!")
     }
   </script>
 </body>
